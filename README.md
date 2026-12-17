@@ -1,16 +1,15 @@
-## Hi there 👋
+## About Me
 
-<!--
-**nnnoilpuma12/nnnoilpuma12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+社内SEです。
 
-Here are some ideas to get you started:
+## Personal Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 家計簿管理アプリ
+- 筋トレ記録アプリ
+
+## Tech Stack
+
+- TypeScript / JavaScript
+- React / Next.js
+- Firebase
+- GitHub / Vercel
