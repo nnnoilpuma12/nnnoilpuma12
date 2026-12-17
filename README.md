@@ -1,6 +1,6 @@
 ## About Me
 
-社内SEです。
+関東でSEをしています。
 
 ## Personal Projects
 
